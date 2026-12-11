@@ -13,8 +13,8 @@
 - 링크 리다이렉트: `api/r.ts` (http/https만 허용).
 - 프론트(`src/`): 뉴스 피드, 날짜 이동, 태그 필터·관리, 브리핑, 맨 위로 버튼, 다크모드, 공유/복사(Kakao 포함).
 - 앱 아이콘·파비콘: 네이비/핑크 A 심볼(#34, #36).
-- 배포: Vercel, 공개 주소 `https://ai-news-feed-v2.vercel.app`. 로컬 개발 서버는 `api/*` 핸들러를 그대로 재사용한다(#27).
+- 배포: Vercel(주소·확인 방법 → CLAUDE.md 리포 정보). 로컬 개발 서버는 `api/*` 핸들러를 그대로 재사용한다(#27).
 
 ## 다음 작업 후보
 - README.md를 사람용 개요로 교체(규칙은 적지 않는다).
-- PR에서 `npm run lint`·`build`를 돌리는 GitHub Actions CI 추가
+- PR에서 `npm run lint`·`build`를 돌리는 GitHub Actions CI 추가.
