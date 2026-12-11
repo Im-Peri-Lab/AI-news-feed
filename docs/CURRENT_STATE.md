@@ -1,9 +1,9 @@
 # 현재 상태
 
-마지막 업데이트: 2026-12-11 (반영한 마지막 PR: #39)
+마지막 업데이트: 2026-12-11 (반영한 마지막 PR: #40)
 
 ## 리스크·미확인
-- CI(GitHub Actions)가 없다. PR 검증은 Vercel 검사와 로컬 `npm run lint`·`npm run build`에 의존한다. 자동 테스트 코드는 리포에서 찾지 못했다.
+- 자동 테스트 코드는 리포에서 찾지 못했다. CI(`.github/workflows/ci.yml`)는 lint·build만 검사한다.
 - 프로덕션 환경변수 등록 상태와 Edge Config 실제 데이터는 리포에서 확인할 수 없다(미확인).
 
 ## 현재 기능
@@ -13,8 +13,8 @@
 - 링크 리다이렉트: `api/r.ts` (http/https만 허용).
 - 프론트(`src/`): 뉴스 피드, 날짜 이동, 태그 필터·관리, 브리핑, 맨 위로 버튼, 다크모드, 공유/복사(Kakao 포함).
 - 앱 아이콘·파비콘: 네이비/핑크 A 심볼(#34, #36).
+- CI: PR·main push에서 GitHub Actions `lint-build`(Node 22, `npm ci`→lint→build, 비밀값 불필요)(#40).
 - 배포: Vercel(주소·확인 방법 → CLAUDE.md 리포 정보). 로컬 개발 서버는 `api/*` 핸들러를 그대로 재사용한다(#27).
 
 ## 다음 작업 후보
 - README.md를 사람용 개요로 교체(규칙은 적지 않는다).
-- PR에서 `npm run lint`·`build`를 돌리는 GitHub Actions CI 추가.

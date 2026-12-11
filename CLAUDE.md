@@ -3,7 +3,7 @@
 ## 리포 정보
 - 개요: 한국어 AI/AX 뉴스를 매일 수집·태깅·브리핑하는 React + Vercel Functions 앱.
 - 명령: 실행 `npm run dev`(로컬, tsx → `server.ts`) / 검증 `npm run lint`(타입체크 `tsc --noEmit`, 커밋 전 필수) / 빌드 `npm run build`
-- CI: GitHub Actions 없음 — PR에 잡히는 Vercel 검사 통과 + 로컬 `npm run lint`·`npm run build` 통과가 기준
+- CI: PR·main push에서 GitHub Actions `ci.yml`의 `lint-build`(npm ci → lint → build) 검사 + Vercel 검사 통과가 기준
 - 확인 방식: Track A는 `npm run dev`로 띄운 로컬 서버(기본 포트 3000, `PORT`로 변경)에서 확인. 로컬 실행에는 `.env.local`이 필요하고 변수 이름은 `.env.example`에 있다. Track B 지원(Vercel Preview). 공개 주소는 **`https://ai-news-feed-v2.vercel.app`**(짧은 도메인). `vercel ls`가 출력하는 배포별 긴 URL(`<배포별 긴 URL>.vercel.app`)은 Vercel Standard Protection에 막혀 **SSO 302**가 난다. 배포 실패가 아니다. 배포 성공 여부는 `vercel ls`의 `● Ready` 또는 `gh pr checks`로 판단.
 - 문서 체계:
   | 역할 | 파일 |
