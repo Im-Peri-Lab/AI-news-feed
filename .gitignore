@@ -8,8 +8,11 @@ coverage/
 !.env.example
 .vercel
 .env*.local
-# .claude/ 는 skills/ 만 버전관리한다.
+# Claude Code: skills/ 와 launch.json 만 버전관리 (기기별 설정·worktree 제외)
 # 디렉터리 자체를 무시하면(.claude/) Git이 안으로 들어가지 않아
 # 하위 예외(!)가 동작하지 않으므로 .claude/* 로 적어야 한다.
 .claude/*
 !.claude/skills/
+!.claude/launch.json
+# Codex 스킬 사본 (기준은 .claude/skills/)
+/.agents/
