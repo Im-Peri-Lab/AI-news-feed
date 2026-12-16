@@ -15,6 +15,13 @@
   | 스펙·명령 | `.claude/skills/` 3개 (news-collection / design-system / ai-briefing) |
   | 외부 스킬 | 없음 |
 - 승인 예외: 없음
+- 기기별 환경: 로컬 리포 경로는 기기마다 다르다.
+  | 기기 | 로컬 리포 경로 |
+  |---|---|
+  | 회사 맥북 | `~/workspace/work/AI-news-feed` |
+  | 개인 맥북 | 개인 맥북에서 처음 작업할 때 기록 |
+  - 작업 시작 전: `git pull --ff-only`
+  - `.env.local`·`.claude/settings.local.json` 은 기기별 파일 — 커밋 금지
 
 ## 리포 전용 규칙·함정
 
